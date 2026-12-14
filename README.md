@@ -1,4 +1,4 @@
-# Torque Desk
+# Open Diagnostic Platform
 
 A native desktop diagnostic workstation prototype built with Rust and GPUI.
 
