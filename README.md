@@ -29,6 +29,3 @@ cargo run
 
 The first build can take some time because GPUI and its native dependencies must be compiled.
 
-## Suggested next architecture step
-
-Keep the UI independent from hardware. Add a `diagnostics` crate with traits such as `VehicleInterface`, `Transport`, `Protocol`, `EcuSession` and `DiagnosticService`. Implement simulated transport first, then add adapters for ELM327 / STN, J2534, CAN, DoIP and OEM-specific workflows. Brand coverage should be capability-driven rather than a collection of hard-coded brand screens.
